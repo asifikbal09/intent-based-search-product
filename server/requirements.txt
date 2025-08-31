@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+transformers
+torch
+scikit-learn
+
